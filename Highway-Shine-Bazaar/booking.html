@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking | Highway Shine Bazaar</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🚗 Shine Bazaar</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="booking-form">
+    <h2>Book a Car Detailing Service</h2>
+    <form id="bookingForm">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="tel" name="phone" placeholder="Phone Number" required />
+      <input type="email" name="email" placeholder="Email Address" required />
+      <input type="text" name="vehicle" placeholder="Vehicle Type & Model" required />
+      <select name="service" required>
+        <option value="">Select Service</option>
+        <option value="Interior Detailing">Interior Detailing</option>
+        <option value="Exterior Wash & Polish">Exterior Wash & Polish</option>
+        <option value="Full Package">Full Package</option>
+      </select>
+      <input type="datetime-local" name="datetime" required />
+      <textarea name="notes" placeholder="Additional Notes"></textarea>
+      <button type="submit">Submit Booking</button>
+    </form>
+    <div id="bookingStatus"></div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
